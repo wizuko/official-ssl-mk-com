@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wizuko.github.io/official-ssl-mk-com/sitemap.xml
